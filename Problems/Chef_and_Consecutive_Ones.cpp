@@ -16,8 +16,9 @@ int main()
     {
         cin >> a[i];
         if (a[i] == 1)
+        {
             cnt++;
-
+        }
         else
         {
             mx = max(mx, cnt);
