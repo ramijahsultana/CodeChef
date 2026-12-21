@@ -42,4 +42,3 @@ int main()
     return 0;
 }
 
-//test for application of difficulty rating order
