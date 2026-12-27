@@ -25,5 +25,3 @@ int main()
 
     return 0;
 }
-
-// test for the maximum value in an array
